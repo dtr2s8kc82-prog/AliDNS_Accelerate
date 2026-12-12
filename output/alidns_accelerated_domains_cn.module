@@ -1,6 +1,6 @@
 #!name=AliDNS for accelerated-domains.china.conf
 #!desc=Auto-generated from felixonmars/dnsmasq-china-list accelerated-domains.china.conf
-#!updated=2026-12-11 18:01:04Z
+#!updated=2026-12-12 16:48:53Z
 
 [Host]
 0.zone = server:https://dns.alidns.com/dns-query
